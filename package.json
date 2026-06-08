@@ -1,0 +1,39 @@
+{
+  "name": "cripstore",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "migrate:sqlite-to-mariadb": "node scripts/migrate-sqlite-to-mariadb.js",
+    "pretty": "prettier --write \"./**/*.{js,jsx,mjs,cjs,ts,tsx,json}\""
+  },
+  "dependencies": {
+    "@nextui-org/react": "^2.6.11",
+    "@stripe/stripe-js": "^9.4.0",
+    "bcryptjs": "^3.0.3",
+    "classcat": "^5.0.5",
+    "dotenv": "^16.3.1",
+    "mysql2": "^3.4.0",
+    "next": "16.2.4",
+    "next-auth": "^5.0.0-beta.31",
+    "node-cron": "^4.2.1",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "stripe": "^22.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.4",
+    "prettier": "^3.8.3",
+    "sqlite3": "^6.0.1",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
